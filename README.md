@@ -11,14 +11,14 @@ The gallery uses custom GLSL vertex and fragment shaders to create a dynamic 3D 
 ## 📸 Project Preview
 
 <p align="center">
-  <img src="src/assets/readme/01.png" alt="3D Gallery Preview" width="48%" />
-  <img src="src/assets/readme/02.png" alt="S-Curve Gallery Layout" width="48%" />
+  <img src="./asset/readme/image1.png" alt="3D Gallery Preview" width="48%" />
+  <img src="./asset/readme/image2.png" alt="S-Curve Gallery Layout" width="48%" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="src/assets/readme/03.png" alt="Interactive Gallery View" width="48%" />
   <img src="src/assets/readme/04.png" alt="Gallery Focus Mode" width="48%" />
-</p>
+</p> -->
 
 ## 🎨 Key Features
 
@@ -154,16 +154,18 @@ It demonstrates how mathematical geometry, real-time graphics rendering, shader 
 
 Frontend Developer | Creative Web Designer
 
-- GitHub: https://github.com/nigammishra(YOUR_GITHUB_PROFILE_URL)
-- Portfolio: (https://nigammishra.github.io/Nigam_mishra/)(YOUR_PORTFOLIO_URL)
-- LinkedIn: https://www.linkedin.com/in/nigam-mishra 2379642ab/ (YOUR_LINKEDIN_URL)
+Connect with me:
+
+- 💻 **GitHub:** [nigammishra](https://github.com/nigammishra)
+- 🌐 **Portfolio:** [Nigam Mishra](https://nigammishra.github.io/Nigam_mishra/)
+- 💼 **LinkedIn:** [Nigam Mishra](https://www.linkedin.com/in/nigam-mishra2379642ab/)
 
 ---
 
 <p align="center">
-  ⭐ If you like this project, don't forget to give it a star!
+  **Let's Connect and Create Something Amazing!**
 </p>
 
 <p align="center">
-  **Designed & Developed with ❤️ by Nigam Mishra**
+  Designed & Developed with ❤️ by **Nigam Mishra**
 </p>
